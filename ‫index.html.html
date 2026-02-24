@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Social Change | Empowerment Technology</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f0f4f8;
+    scroll-behavior: smooth;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #0052cc, #00b3b3);
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+    animation: fadeIn 2s ease-in-out;
+}
+
+header h1 {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+/* NAVIGATION */
+nav {
+    background: #003366;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00ffff;
+}
+
+/* SECTIONS */
+section {
+    padding: 60px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+h2 {
+    text-align: center;
+    color: #0052cc;
+    margin-bottom: 30px;
+}
+
+/* CARDS */
+.card {
+    background: white;
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    transform: translateY(30px);
+    opacity: 0;
+    transition: all 0.8s ease;
+}
+
+.card.show {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+/* IMAGES */
+.section-img {
+    width: 100%;
+    border-radius: 10px;
+    margin: 15px 0;
+    transition: transform 0.5s ease;
+}
+
+.section-img:hover {
+    transform: scale(1.05);
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #00b3b3;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #0052cc;
+}
+
+/* FOOTER */
+footer {
+    background: #003366;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Social Change in the Digital Age</h1>
+    <p>Empowerment Technology | Grade 11 Performance Task</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#importance">Importance</a>
+    <a href="#technology">Technology</a>
+    <a href="#examples">Examples</a>
+    <a href="#conclusion">Conclusion</a>
+</nav>
+
+<section id="about">
+    <h2>What is Social Change?</h2>
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" class="section-img" alt="Community">
+        <p>
+            Social change refers to the transformation of society’s culture, behavior, and institutions over time. 
+            It occurs when individuals and communities work together to improve conditions, promote equality, 
+            and solve social problems.
+        </p>
+    </div>
+</section>
+
+<section id="importance">
+    <h2>Why is Social Change Important?</h2>
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1509099836639-18ba1795216d" class="section-img" alt="Importance">
+        <ul>
+            <li>Promotes justice and equality</li>
+            <li>Protects human rights</li>
+            <li>Improves quality of life</li>
+            <li>Encourages active citizenship</li>
+            <li>Builds stronger communities</li>
+        </ul>
+    </div>
+</section>
+
+<section id="technology">
+    <h2>Technology as a Tool for Social Change</h2>
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c" class="section-img" alt="Technology">
+        <p>
+            Empowerment Technology allows individuals to create, share, and communicate ideas globally. 
+            Social media, blogs, and websites enable people to raise awareness, organize communities, 
+            and drive positive change faster than ever.
+        </p>
+    </div>
+</section>
+
+<section id="examples">
+    <h2>Examples of Social Change</h2>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1494526585095-c41746248156" class="section-img" alt="Environment">
+        <h3>Environmental Campaigns</h3>
+        <p>Youth use digital platforms to promote climate awareness and sustainability.</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac" class="section-img" alt="Gender Equality">
+        <h3>Gender Equality</h3>
+        <p>Online movements promote equal rights, challenge discrimination, and spread awareness.</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18" class="section-img" alt="Anti-Bullying">
+        <h3>Anti-Bullying Advocacy</h3>
+        <p>Schools use technology to promote kindness and stop cyberbullying campaigns online.</p>
+    </div>
+
+</section>
+
+<section id="conclusion">
+    <h2>Conclusion</h2>
+    <div class="card">
+        <p>
+            Social change is essential for building a fair and progressive society. 
+            Through Empowerment Technology, students can responsibly use digital tools 
+            to inspire positive transformation.
+        </p>
+        <a href="#" class="btn">Be the Change</a>
+    </div>
+</section>
+
+<footer>
+    <p>Created by: Alyanna Marie | Grade 11 | Empowerment Technology</p>
+</footer>
+
+<script>
+const cards = document.querySelectorAll('.card');
+window.addEventListener('scroll', () => {
+    const triggerBottom = window.innerHeight * 0.85;
+    cards.forEach(card => {
+        const cardTop = card.getBoundingClientRect().top;
+        if(cardTop < triggerBottom) {
+            card.classList.add('show');
+        }
+    });
+});
+</script>
+
+</body>
+</html>
